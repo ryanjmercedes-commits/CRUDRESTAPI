@@ -1,0 +1,19 @@
+{
+  "name": "crud-rest-api",
+  "version": "1.0.0",
+  "description": "CRUD REST API with Node.js, Express and PostgreSQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "psql -f db/init.sql"
+  },
+  "keywords": ["express", "postgresql", "crud", "rest-api"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.3"
+  }
+}
